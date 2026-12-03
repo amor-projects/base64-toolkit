@@ -52,7 +52,7 @@ Run the relevant checks before submitting changes. Browser-level coverage can be
 
 ## Configuration
 
-The canonical site URL defaults to `https://best-base64-toolkit.vercel.app`. Set `NEXT_PUBLIC_SITE_URL` in the deployment environment when using another domain:
+The canonical site URL defaults to `https://base64-kit.vercel.app`. Set `NEXT_PUBLIC_SITE_URL` in the deployment environment when using another domain:
 
 ```bash
 NEXT_PUBLIC_SITE_URL=https://your-domain.example
@@ -96,7 +96,7 @@ The current operator and contact details are:
 - **General contact:** [base64.toolkit@gmail.com](mailto:base64.toolkit@gmail.com)
 - **Privacy contact:** [amorzephyr@gmail.com](mailto:amorzephyr@gmail.com)
 - **Bug reports:** [GitHub Issues](https://github.com/amor-projects/base64-toolkit/issues)
-- **Production URL:** [best-base64-toolkit.vercel.app](https://best-base64-toolkit.vercel.app/)
+- **Production URL:** [base64-kit.vercel.app](https://base64-kit.vercel.app/)
 
 The effective date for the Privacy Policy and Terms still needs to be selected before those pages are treated as final.
 
